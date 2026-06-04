@@ -1,0 +1,7 @@
+pandas>=2.2
+pyarrow>=17
+pyspark>=4.1
+pytest>=8.0
+streamlit>=1.35
+plotly>=5.22
+kafka-python>=2.0
